@@ -1,6 +1,26 @@
 <html>
 
-	<title>Docker built it !! </title>
+	<head>
+		<title>Docker built it !! </title>
+		<script>
+		(function(apiKey){
+		    (function(p,e,n,d,o){var v,w,x,y,z;o=p[d]=p[d]||{};o._q=o._q||[];
+		    v=['initialize','identify','updateOptions','pageLoad','track', 'trackAgent'];for(w=0,x=v.length;w<x;++w)(function(m){
+		    o[m]=o[m]||function(){o._q[m===v[0]?'unshift':'push']([m].concat([].slice.call(arguments,0)));};})(v[w]);
+		    y=e.createElement(n);y.async=!0;y.src='https://cdn.pendo.io/agent/static/'+apiKey+'/pendo.js';
+		    z=e.getElementsByTagName(n)[0];z.parentNode.insertBefore(y,z);})(window,document,'script','pendo');
+		})('264bd46e-f5a6-476a-8979-f096a6871fb2');
+		</script>
+		<script>
+		// This static page has no sign-in flow, so start Pendo with an anonymous visitor.
+		// An empty id lets the SDK reuse a previous anonymous visitor from cookies or localStorage.
+		pendo.initialize({
+		    visitor: {
+		        id: ''
+		    }
+		});
+		</script>
+	</head>
 	<body>
 		<h1>Hi, I am running docker</h1>
 	</body>
